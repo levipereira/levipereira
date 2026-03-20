@@ -27,6 +27,7 @@ MLOps         TAO Toolkit · model monitoring · drift detection · Kubernetes
 Languages     Python · C++ · Bash · SQL
 Infra         Docker · PostgreSQL · Kafka · FastAPI · Linux (AIX · RHEL · Ubuntu)
 Databases     Oracle (RMAN · ASM · RAC) · PostgreSQL
+Data          Database design · Schema modeling · Query optimization · PL/SQL
 ```
  
 ---
