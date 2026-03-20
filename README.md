@@ -20,7 +20,10 @@ MLOps Engineer & Computer Vision specialist focused on NVIDIA AI infrastructure 
 ## Stack
  
 ```
-Detection     YOLO v9/v10/v11 · RT-DETR · D-FINE · SAHI
+Detection     YOLO Series · RT-DETR · D-FINE · SAHI
+Segmentation  SAM · SAM2 · SegFormer · DeepLab v3+
+Transformers  ViT-based detectors · Grounding DINO · CLIP
+Other CV      Pose Estimation · OCR / Document AI
 Optimization  TensorRT · ONNX · INT8 QAT · CUDA · cuDNN
 Serving       NVIDIA Triton Inference Server · DeepStream · GStreamer
 MLOps         TAO Toolkit · model monitoring · drift detection · Kubernetes
